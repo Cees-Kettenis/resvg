@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -56 240 220">
+  <rect x="-24" y="-56" width="240" height="220" fill="white"/>
+  <path d="M 28 140 H 192 M 40 88 V 152" fill="none" stroke="#33809f" stroke-width="1"/>
+  <text x="40" y="140" font-family="Noto Sans" font-size="0px" fill="#202632">
+    <tspan></tspan>
+    <tspan font-size="48px">Text</tspan>
+  </text>
+</svg>

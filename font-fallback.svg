@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160">
+  <rect width="320" height="160" fill="white"/>
+  <text font-family="Noto Mono" font-size="132" font-weight="400" fill="#202632"
+        x="160" y="116" text-anchor="middle">H₂O</text>
+</svg>
